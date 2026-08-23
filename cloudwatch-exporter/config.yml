@@ -1,0 +1,15 @@
+region: eu-north-1
+
+metrics:
+  - aws_namespace: AWS/EC2
+    aws_metric_name: CPUUtilization
+    aws_dimensions:
+      - InstanceId
+    aws_dimension_select:
+      InstanceId:
+        - i-0fb5c3f5782d807f0
+    aws_statistics:
+      - Average
+    period_seconds: 300
+    range_seconds: 600
+    delay_seconds: 300
