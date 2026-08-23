@@ -1,1 +1,5 @@
 .env
+*.tar.gz
+grafana.db
+prometheus_data/
+grafana_data/

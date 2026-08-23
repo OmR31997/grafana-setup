@@ -1,0 +1,16 @@
+regions:
+
+  - name: stockholm
+    region: eu-north-1
+    instances:
+      - i-0fb5c3f5782d807f0
+
+  - name: mumbai
+    region: ap-south-1
+    instances:
+      - i-0123456789abcdef0
+
+  - name: virginia
+    region: us-east-1
+    instances:
+      - i-0987654321abcdef0
